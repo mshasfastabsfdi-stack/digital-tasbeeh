@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مسبحة إلكترونية | Digital Tasbeeh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>مسبحة إلكترونية</h1>
+
+    <select id="dhikr-select" aria-label="اختر الذكر">
+      <option value="سبحان الله">سبحان الله</option>
+      <option value="الحمد لله">الحمد لله</option>
+      <option value="لا إله إلا الله">لا إله إلا الله</option>
+      <option value="الله أكبر">الله أكبر</option>
+      <option value="أستغفر الله">أستغفر الله</option>
+    </select>
+
+    <div class="counter-box">
+      <span id="count">0</span>
+      <small>الهدف: <span id="target">33</span></small>
+    </div>
+
+    <button id="tasbeeh-btn" class="main-btn">سبّح</button>
+
+    <div class="controls">
+      <button id="reset-btn" class="secondary-btn">تصفير</button>
+      <button id="target-btn" class="secondary-btn">تغيير الهدف (33 / 100)</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
